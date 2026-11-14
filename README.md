@@ -32,7 +32,7 @@ The environment simulates a business network where users, computers and resource
 
 | Component        | Purpose                         |
 | ---------------- | ------------------------------- |
-| Libvirt/QEMU     | Virtualisation platform         |
+| KVM/QEMU         | Virtualisation platform         |
 | Windows Server   | Domain Controller               |
 | Windows 10       | Domain Workstation              |
 | Active Directory | Centralised identity management |
